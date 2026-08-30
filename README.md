@@ -1,9 +1,13 @@
+
+
 # Countdown
 Pure Javascript Countdown - supports IE9+
 
 CodePen Demo: http://codepen.io/fionnachan/pen/EZgRzy/
 
 ### HTML must-haves:
+
+Each `.day`, `.hour`, `.min`, and `.sec` must contain a `.num` and a `.word` element.
 
 ```
 .whatever-name with data-date="dd-mm-yyyy"
